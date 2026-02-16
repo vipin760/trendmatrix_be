@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <style>
+      :root {
+        --bg: #081018;
+        --card: #102030;
+        --accent: #35d07f;
+        --text: #ecf3fa;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: radial-gradient(circle at 10% 20%, #16324d, var(--bg) 60%);
+        color: var(--text);
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+      }
+
+      .card {
+        width: min(90vw, 640px);
+        padding: 32px;
+        border-radius: 16px;
+        background: linear-gradient(145deg, #15304b, var(--card));
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 20px 48px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 2rem;
+      }
+
+      p {
+        margin: 0;
+        color: #b8ccde;
+      }
+
+      .status {
+        color: var(--accent);
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1><%= title %></h1>
+      <p><span class="status"><%= message %></span></p>
+    </main>
+  </body>
+</html>
